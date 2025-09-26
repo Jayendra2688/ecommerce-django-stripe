@@ -18,6 +18,7 @@ from stripe_python import get_products
 
 stripe.api_key = getattr(settings, 'STRIPE_SECRET_KEY')
 
+
 def index(request):
     # Collect Products
     products = []
